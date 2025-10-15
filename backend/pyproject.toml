@@ -1,0 +1,30 @@
+[project]
+name = "foundational-skill-diagnostician"
+version = "0.1.0"
+description = "AI-powered 5-question quiz system using LangGraph, RAG, and RAGAS"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+dependencies = [
+    "fastapi==0.111.0",
+    "uvicorn[standard]==0.30.1",
+    "python-dotenv==1.0.1",
+    "pydantic==2.7.4",
+    "pydantic-settings==2.3.4",
+    # LangChain & LangGraph (matching Sessions 7-10 compatibility)
+    "langchain==0.2.11",
+    "langchain-openai==0.1.17",
+    "langchain-community==0.2.10",
+    "langchain-qdrant==0.1.3",
+    "langgraph==0.1.19",
+    # OpenAI & Qdrant
+    "openai==1.40.0",
+    "qdrant-client==1.9.2",
+    # PDF Processing
+    "pypdf==4.2.0",
+    # RAGAS for evaluation
+    "ragas==0.1.12",
+    # Testing
+    "pytest==8.2.2",
+    "pytest-asyncio==0.23.7",
+    "httpx==0.27.0",
+]
